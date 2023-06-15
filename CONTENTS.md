@@ -5,3 +5,5 @@ TABLE OF CONTENTS
 [DISCUSSION](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
 
 [DRAWINGS](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+
+[(Go back to Home page...)](https://github.com/IronAutie/FractalClosedMemory/wiki)
