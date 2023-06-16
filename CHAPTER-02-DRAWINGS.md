@@ -52,4 +52,4 @@
 
 [Plate  26 of  26:  Plane has front rows clear test](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-026-OF-026:-FRACTAL-MARK-AND-SWEEP-HAS-FRONT-ROWS-TEST-FUNCTION)
 
-[(Go back to TABLE OF DRAWINGS)](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+[(Go back to Table Of Drawings)](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
