@@ -22,6 +22,8 @@ TABLE OF DRAWINGS FOR CHAPTER 2
 
 [Plate  11 of  26: Inside row look-up tables](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-011-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LOOK-UP-TABLES)
 
+[Plate  12 of  26: Inside row left-hand search look-up table](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-012-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LH-SEARCH-LUT)
+
 [Plate  13 of  26: Inside row right-hand search look-up table](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-013-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-RH-SEARCH-LUT)
 
 [Plate  14 of  26: Inside row center search look-up table](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT)
