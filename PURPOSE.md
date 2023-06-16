@@ -1,8 +1,8 @@
-The contents of this wiki is meant to display my research
+The contents of this wiki are meant to display my research
 in computer science, in an online open dissertation format,
 in the hopes that an accredited computer science department
 somewhere in the world might see fit to sponsor from this
-dissertation and its resultant attending research papers,
+dissertation and its resulting attendant research papers,
 a doctorate by publication.
 
 For reasons of health, I have not had the same opportunity 
