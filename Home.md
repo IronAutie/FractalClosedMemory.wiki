@@ -1,6 +1,6 @@
 Fractal Closed Memory
 
-An Open Dissertation in Wiki format by Andrew Jonathan Fine
+An Open Dissertation in the field of Computer Science, in Wiki format, by Andrew Jonathan Fine
 
 All contents of this GitHub project are Copyright 2023 by Andrew Jonathan Fine, all rights reserved.
 
