@@ -51,3 +51,5 @@ TABLE OF DRAWINGS FOR CHAPTER 2
 [Plate  25 of  26:  Multiple rows test for adjacent planes](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-025-OF-026:-FRACTAL-MARK-AND-SWEEP-MULTIPLE-ROWS-TEST-(PLANE-P,-Q;-AMOUNT))
 
 [Plate  26 of  26:  Plane has front rows clear test](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-026-OF-026:-FRACTAL-MARK-AND-SWEEP-HAS-FRONT-ROWS-TEST-FUNCTION)
+
+[(Go back to TABLE OF DRAWINGS)](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
