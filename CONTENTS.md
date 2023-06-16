@@ -8,5 +8,6 @@ TABLE OF CONTENTS
 
 [DRAWINGS](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
 
+[BIOGRAPHY](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
 
 [(Go back to home page)](https://github.com/IronAutie/FractalClosedMemory/wiki)
