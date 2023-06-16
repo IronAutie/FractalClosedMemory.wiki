@@ -6,4 +6,4 @@
 
 [Chapter 3 Drawings](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03-DRAWINGS)
 
-[(Go back to TABLE OF CONTENTS)](https://github.com/IronAutie/FractalClosedMemory/wiki/Table-of-Contents)
+[(Go back to Table Of Contents)](https://github.com/IronAutie/FractalClosedMemory/wiki/Table-of-Contents)
