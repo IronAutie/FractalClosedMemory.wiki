@@ -1,13 +1,17 @@
-# TABLE OF CONTENTS
+# Table Of Contents
 
-[BACKGROUND](https://github.com/IronAutie/FractalClosedMemory/wiki/BACKGROUND)
+[Purpose](https://github.com/IronAutie/FractalClosedMemory/wiki/PURPOSE)
 
-[DISCUSSION](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
+[Background](https://github.com/IronAutie/FractalClosedMemory/wiki/BACKGROUND)
 
-[CONCLUSIONS](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+[Discussion](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
 
-[DRAWINGS](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+[Conclusions](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
 
-[BIOGRAPHY](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+[Drawings](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+
+[Citations](https://github.com/IronAutie/FractalClosedMemory/wiki/CITATIONS)
+
+[Biography](https://github.com/IronAutie/FractalClosedMemory/wiki/BIOGRAPHY)
 
 [(Go back to home page)](https://github.com/IronAutie/FractalClosedMemory/wiki)
