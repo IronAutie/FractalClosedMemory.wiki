@@ -12,6 +12,7 @@ is an attempt to make the chances for success a little better.
 Thank you for your time and kind consideration.
 
 Andrew Jonathan Fine
+
 i.am.extremely.useful@gmail.com
 
 
