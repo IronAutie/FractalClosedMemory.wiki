@@ -1,7 +1,9 @@
 TABLE OF DRAWINGS
 
-[Data Structure For Small Embedded Systems](https://github.com/IronAutie/FractalClosedMemory/wiki/Data-Structure-For-Small-Embedded-Systems)
+[Chapter 1 Drawings](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-01-DRAWINGS)
 
-[Wrapped Pointer For Small Embedded Systems](https://github.com/IronAutie/FractalClosedMemory/wiki/Wrapped-Pointer-For-Small-Embedded-Systems)
+[Chapter 2 Drawings](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DRAWINGS)
+
+[Chapter 3 Drawings](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03-DRAWINGS)
 
 [(Go back to TABLE OF CONTENTS)](https://github.com/IronAutie/FractalClosedMemory/wiki/CONTENTS)
