@@ -8,7 +8,9 @@ All contents of this GitHub project are licensed to the public as Creative Commo
 
 You may freely use the ideas or code in this project (Creative Commons) so long as both public attribution is made (BY or "attribution" terms of above license) and your modifications are shared as publicly as they are here (SA or "share-alike" terms of above license).
 
-[Please support my continued research!](https://www.buymeacoffee.com/IronAutie)
+
+
+[Please support!](https://www.buymeacoffee.com/IronAutie) my continued [research](https://github.com/IronAutie/FractalClosedMemory/wiki/CONTENTS) !
 
 God Bless!
 
