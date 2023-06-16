@@ -40,4 +40,9 @@ TABLE OF DRAWINGS FOR CHAPTER 2
 
 [Plate  21 of  26: Large and huge allocation cases](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-021-OF-026:-FRACTAL-MARK-AND-SWEEP-LARGE-AND-HUGE-ALLOCATION)
 
+[Plate  22 of  26: Between planes search](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-022-OF-026:-FRACTAL-MARK-AND-SWEEP-BETWEEN-PLANES-SEARCH)
+
+[Plate  23 of  26:  Multiple rows test in single plane](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-023-OF-026:-FRACTAL-MARK-AND-SWEEP-MULTIPLE-ROWS-TEST-(PLANE,-AMOUNT))
+
+[Plate  24 of  26: Check rows subset helper function](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-024-OF-026:-FRACTAL-MARK-AND-SWEEP-CHECK-ROWS-SUBSET)
 
