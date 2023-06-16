@@ -1,3 +1,5 @@
+# Purpose
+
 The contents of this wiki are meant to display my research
 in computer science, in an online open dissertation format,
 in the hopes that an accredited computer science department
@@ -15,4 +17,5 @@ Andrew Jonathan Fine
 
 i.am.extremely.useful@gmail.com
 
+[(Go back to home page)](https://github.com/IronAutie/FractalClosedMemory/wiki)
 
