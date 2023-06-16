@@ -37,3 +37,7 @@ TABLE OF DRAWINGS FOR CHAPTER 2
 [Plate  19 of  26: Small allocation helper functions](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-019-OF-026:-FRACTAL-MARK-AND-SWEEP-SMALL-ALLOCATION-HELPER-FUNCTIONS)
 
 [Plate  20 of  26: Medium allocation case](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-020-OF-026:-FRACTAL-MARK-AND-SWEEP-MEDIUM-ALLOCATION-CASE)
+
+[Plate  21 of  26: Large and huge allocation cases](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-021-OF-026:-FRACTAL-MARK-AND-SWEEP-LARGE-AND-HUGE-ALLOCATION)
+
+
