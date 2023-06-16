@@ -1,0 +1,1 @@
+![SKM_C25823061611180_0021](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/2792cd9e-b64b-43e5-88e9-90c29b99fe5e)
