@@ -10,7 +10,7 @@ You may freely use the ideas or code in this project (Creative Commons) so long 
 
 [Please support](https://www.buymeacoffee.com/IronAutie) my continued [research](https://github.com/IronAutie/FractalClosedMemory/wiki/Table-of-Contents)!
 
-Better yet, please [take an interest in it](https://github.com/IronAutie/FractalClosedMemory/wiki/PURPOSE).
+Better yet, [please take an interest in it](https://github.com/IronAutie/FractalClosedMemory/wiki/PURPOSE).
 
 God Bless!
 
