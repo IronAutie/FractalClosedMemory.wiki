@@ -4,9 +4,9 @@ An Open Dissertation by Andrew Jonathan Fine
 
 All contents of this GitHub project are Copyright 2023 by Andrew Jonathan Fine, all rights reserved.
 
-All contents of this GitHub project are licensed to the public as Creative Commons BY, version 3.0, notwithstanding the limited choices of licensing offered by GitHub. 
+All contents of this GitHub project are licensed to the public as Creative Commons SA-BY, version 3.0, notwithstanding the limited choices of licensing offered here by GitHub. 
 
-You may freely use the ideas or code in this project for commercial or noncommercial use, so long as attribution is properly made at least as viewable to the public as your own.
+You may freely use the ideas or code in this project (Creative Commons) so long as both public attribution is made (BY or "attribution" terms of above license) and your modifications are shared as publicly as they are here (SA or "share-alike" terms of above license).
 
 [Please support my continued research!](https://www.buymeacoffee.com/IronAutie)
 
