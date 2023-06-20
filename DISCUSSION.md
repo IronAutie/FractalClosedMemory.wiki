@@ -8,3 +8,5 @@
 
 [Chapter  4](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-04)
 
+[(Go back to Table Of Contents)](https://github.com/IronAutie/FractalClosedMemory/wiki/Table-of-Contents)
+
