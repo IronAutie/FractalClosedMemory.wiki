@@ -11,11 +11,11 @@ this project was now in good enough condition to leave behind.
 However, this project was not in safe enough hands to leave behind.  
 
 The company owner did not appreciate any of the time or attention I spent away from him attending 
-to my then wife's already fragile mental health, and so in retaliation utilized a series of sham 
+to my then wife, Carol, already having fragile mental health, and so in retaliation utilized a series of sham 
 employee evaluations as a pretext for firing me despite the quality of my work.
 
-When then wife suddenly asked me to suicide with her, that was the last straw for the owner. He
-ordered me to rip this memory allocation project out of his product and destroy all the files. I
+When Carol suddenly asked me to suicide with her, that was the last straw for the owner. He
+ordered me to rip the memory allocation project I designed, out of his product and destroy all the source files. I
 resigned in protest.  In retaliation, he promised he would sue if I used or even so much as cited
 this work, even though he also made it very clear he did not intend to use it himself.
 
