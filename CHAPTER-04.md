@@ -17,7 +17,7 @@ employee evaluations as a pretext for firing me despite the quality of my work.
 When then wife suddenly asked me to suicide with her, that was the last straw for the owner. He
 ordered me to rip this memory allocation project out of his product and destroy all the files. I
 resigned in protest.  In retaliation, he promised he would sue if I used or even so much as cited
-his work, even though he also made it very clear he did not intend to use it himself.
+this work, even though he also made it very clear he did not intend to use it himself.
 
 
 
