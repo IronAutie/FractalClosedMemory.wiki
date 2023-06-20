@@ -12,7 +12,7 @@ However, this project was not in safe enough hands to leave behind.
 
 The company owner did not appreciate any of the time or attention I spent away from him attending 
 to my then wife, Carol, already having fragile mental health, and so in retaliation utilized a series of sham 
-employee evaluations as a pretext for firing me despite the quality of my work.
+employee evaluations as a pretext for firing me despite the quality and scope of my work.
 
 When Carol suddenly asked me to suicide with her, that was the last straw for the owner. He
 ordered me to rip the memory allocation project I designed, out of his product and destroy all the source files. I
