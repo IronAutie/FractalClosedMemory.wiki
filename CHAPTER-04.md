@@ -19,6 +19,12 @@ ordered me to rip the memory allocation project I designed, out of his product a
 resigned in protest.  In retaliation, he promised he would sue if I used or even so much as cited
 this work, even though he also made it very clear he did not intend to use it himself.
 
+He indeed eventually took down from his website any and all products in which I was involved.  I can provide Wayback Machine links in private as proof of my involvement, upon request.
+
+I had to wait approximately 35 years, until he was safely retired, most likely dead, and certainly no longer his own company's problem, before I could revisit this old work on the advice of my therapist.
+
+Because I am receiving Social Security Disability Insurance due to bring made unemployable from a slew of this and other traumas, and because SSDI cannot be attached even in a civil judgement, I now feel safely beyond the owner's reach if I do discuss my work at this time.
+
 
 
 
