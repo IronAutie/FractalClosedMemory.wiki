@@ -25,6 +25,10 @@ I had to wait approximately 35 years, until he was safely retired, most likely d
 
 Because I am receiving Social Security Disability Insurance due to bring made unemployable from a slew of this and other traumas, and because SSDI cannot be attached even in a civil judgement, I now feel safely beyond the owner's reach if I do discuss my work at this time.
 
+In 2023 I drew the data structures from my personal memory, as I was not allowed to keep any records of my prior work when I was forced to resign. To me the structures remained very clear as they formed an undying symbol of all the trauma stemming from my unfortunate incident. I then wrote wrote new pseudo-code to manipulate the data structures.
+
+In the following chapters, I shall discuss this algorithm more objectively.
+
 
 
 
