@@ -11,5 +11,5 @@ during the beginnings of computer science, none of which seem to employ a fracta
 
 However, for two or more dimensions, the field of bin-packing is a currently vigorous and
 well-studied field with plenty of competition.  An in-depth exploration is not strictly 
-necessary as we are not dealing with higher dimension searches, but I noticed a few interesting
-facts about them ripe for exploitation by investigators by one-dimensional search algorithms.
+necessary as we are not trying to develop higher dimension searching here, but I noticed a 
+few interesting items about them whose results may pertain to one dimensional searching.
