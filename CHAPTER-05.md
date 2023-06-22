@@ -8,7 +8,8 @@ First Fit works by sweeping the random access memory for an unused series of adj
 whose gap is sufficiently large to satisfy the caller's request for memory.  In actual practice,
 of garbage collection <sup>[ ]</sup> is not a requirement, pointer to the unused end of the 
 remaining memory space is maintained for best speed.  Otherwise, we can keep track of the unused
-memory remaining through a variety of means, a simple example being a bit-map <sup>[ ]</sup>.
+memory remaining through a variety of means, a simple example being a memory sector utilization 
+map where each bit represents a sector in use<sup>[ ]</sup>.
 
 Fractal Mark And Sweep works as a "drop-in" replacement for First Fit.
 
@@ -18,3 +19,6 @@ space and the random access memory space.
 The isomorphism is in the form of a 4-level 32-way tree serving as the intermediate data structure,
 a generalization of octree data structures for supporting rapid searches in many applications <sup>[ ]</sup>.
 Our isomorphism is expressed as a short body of arithmetic identities.
+
+The lowest levels of the tree are individual bits in their own sector utilization map.  The middle and 
+upper levels of the tree maintain additive counts of all memor
