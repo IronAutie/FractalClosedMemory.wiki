@@ -13,3 +13,6 @@ However, for two or more dimensions, the field of bin-packing is a currently vig
 well-studied field with plenty of competition.  An in-depth exploration is not strictly 
 necessary as we are not trying to develop higher dimension searching here, but I noticed a 
 few interesting items about them whose results may pertain to one dimensional searching.
+
+An easy example of two dimensional bin-packing is the Voronoi diagram, as created by example
+searches such as Fortune's algorithm[]. 
