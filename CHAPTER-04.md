@@ -34,7 +34,7 @@ the original owner's customers.  While my work could be still be seen as a propr
 I am claiming that trade secret now as mine because that secret is now abandoned property. That
 trade secret was for 35 years suppressed and unused for no practical reason, only spite on the part
 of an owner who is definitely retired, most likely deceased from old age, and certainly no longer his
-former company's problem after he sold his business many years ago.
+former company's problem after he sold his business to its current administration decades ago.
 
 I had to wait approximately 35 years before I could revisit this old work on the advice of my therapist.
 
