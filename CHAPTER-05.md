@@ -4,7 +4,7 @@ To begin discussing the implications of Fractal Mark And Sweep as a memory manag
 mention for reference the naive online First Fit approximation algorithm for bin-packing <sup>[ ]</sup> in a 
 closed interval of random-access-memory RAM registers used by a microprocessor <sup>[ ]</sup>.
 
-First Fit works by sweeping the random access memory for an unused series of adjacent registers
+First Fit works by sweeping the random access memory, from low to high index, for an unused series of adjacent registers
 whose gap is sufficiently large to satisfy the caller's request for memory.  In actual practice,
 of garbage collection <sup>[ ]</sup> is not a requirement, pointer to the unused end of the 
 remaining memory space is maintained for best speed.  Otherwise, we can keep track of the unused
