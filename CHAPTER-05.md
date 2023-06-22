@@ -1,8 +1,8 @@
 [ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
 
-[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-01)
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-04)
 
-[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02)
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-06)
 
 ### Chapter  5
 
