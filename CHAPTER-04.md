@@ -11,8 +11,9 @@ this project was now in good enough condition to leave behind.
 However, this project was not in safe enough hands to leave behind.  
 
 The company owner did not appreciate any of the time or attention I spent away from him attending 
-to my then wife, Carol, already having fragile mental health, and so in retaliation utilized a series of sham 
-employee evaluations as a pretext for firing me despite the quality and scope of my work.
+to my then wife, Carol, already having fragile mental health, and so in retaliation over a series
+of years utilized a series of sham employee evaluations as a pretext for making me resign, despite 
+the quality and scope of my work.  I hung on until I decided this project was finally finished.
 
 When Carol suddenly asked me to suicide with her, that was the last straw for the owner. He
 ordered me to rip out the memory allocation project I designed, out of his product, replace it with
@@ -20,9 +21,10 @@ naive online first fit memory allocation, and then destroy all my source files a
 become an ordinary engineer on his staff with less control over my own work, less pay, and fewer hours. 
 He also promised he would block any usage of the work I created, he would not verify that I ever
 created it, and he also made it very clear he would not be using it himself.  I resigned in protest.
-In retaliation, he intended to destroy all evidence that I worked for him other than financial records.
+He then proceeded to destroy all evidence that I worked for him other than my payment history.
 
-He indeed eventually took down from his website any and all products in which I was involved.  I can provide Wayback Machine links in private as proof of my involvement, upon request.
+He indeed eventually took down from his website any and all products in which I was involved.  I can 
+provide Wayback Machine links in private as proof of my involvement, upon request.
 
 I had to wait approximately 35 years, until he was safely retired, most likely dead, and certainly no longer his own company's problem, before I could revisit this old work on the advice of my therapist.
 
