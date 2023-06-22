@@ -1,4 +1,4 @@
-### Chapter  4
+### Chapter 4
 
 I was done four years after starting.
 
