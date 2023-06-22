@@ -1,4 +1,12 @@
-The discussion of Chapter 5 shows an avenue for further work to increase the speed and/or
+[ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
+
+<code>&nbsp;</code>
+
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-01)
+
+### Chapter  7
+
+[The discussion in Chapter 5](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-05) shows an avenue for further work to increase the speed and/or
 efficiency of Fractal Mark And Sweep, by experimenting with the order and criterion of the fractal
 tree search from breadth-first-search to something else.
 
