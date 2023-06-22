@@ -31,6 +31,7 @@ The combined sector occupancy map, alongside all the intermediate sector counts,
 
 Using a tree this way allows the possibility of all kinds of "firsts" to be considered rather than
 First Fit's consideration of only the "first" location in linear RAM with the necessary gap <sup>[ ]</sup>.  
+
 As currently implemented, Fractal Mark And Sweep utilizes a breadth-first-search <sup>[ ]</sup> 
 through the tree to find the first potential gap, or bin, to assign to the next memory object needed 
 by the application.
