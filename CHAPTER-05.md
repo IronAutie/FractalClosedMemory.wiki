@@ -1,7 +1,13 @@
+[ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
+
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-01)
+
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02)
+
 ### Chapter  5
 
-To begin discussing the implications of Fractal Mark And Sweep as a memory manager, we first 
-mention for reference the naive online First Fit approximation algorithm for bin-packing <sup>[ ]</sup> in a 
+To begin discussing the implications of Fractal Mark And Sweep as a memory allocator, we first 
+mention for comparison the naive online First Fit approximation algorithm for bin-packing <sup>[ ]</sup> in a 
 closed interval of random-access-memory RAM registers used by a microprocessor <sup>[ ]</sup>.
 
 First Fit works by sweeping the random access memory, from low to high index, for an unused series of adjacent registers
