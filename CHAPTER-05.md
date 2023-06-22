@@ -8,7 +8,7 @@ First Fit works by sweeping the random access memory, from low to high index, fo
 whose gap is sufficiently large to satisfy the caller's request for memory.  In actual practice,
 of garbage collection <sup>[ ]</sup> is not a requirement, pointer to the unused end of the 
 remaining memory space is maintained for best speed.  Otherwise, we can keep track of the unused
-memory remaining through a variety of means, a simple example being a memory sector utilization 
+memory remaining through a variety of means, an example being a memory sector utilization 
 map where each bit represents a sector in use<sup>[ ]</sup>.
 
 Fractal Mark And Sweep works as a "drop-in" replacement for First Fit.
