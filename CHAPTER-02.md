@@ -2,7 +2,7 @@
 
 [ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-01)
 
-[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02)
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03)
 
 ### Chapter  2
 
