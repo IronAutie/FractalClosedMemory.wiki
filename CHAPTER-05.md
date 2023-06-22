@@ -17,8 +17,10 @@ The central premise of Fractal Mark And Sweep is an isomorphism between a wrappe
 space and the random access memory space.
 
 The isomorphism is in the form of a 4-level 32-way tree serving as the intermediate data structure,
-a generalization of octree data structures for supporting rapid searches in many applications <sup>[ ]</sup>.
+a generalization of recursive octree data structures for supporting rapid searches by dividing the
+search space into areas marked as the nodes of the octree <sup>[ ]</sup>.
+
 Our isomorphism is expressed as a short body of arithmetic identities.
 
 The lowest levels of the tree are individual bits in their own sector utilization map.  The middle and 
-upper levels of the tree maintain additive counts of all memor
+upper levels of the tree maintain additive counts of all sectors so far utilized under their control.
