@@ -47,8 +47,9 @@ In 2023 I drew the data structure from my personal memory, as I was not allowed 
 If the ethics of academia are not sufficiently understanding to allow me to utilize my research on the grounds of it
 being a work-for-hire whose permission to use will never be given due to the above circumstances, then I submit said
 ethics have been made for the denizens of Mount Olympus to follow, not ordinary fallible human beings.  The primary
-ethic which should be operating instead, is that research suppressed to deprive its creator of their civil rights should 
-not be treated by academia as research forever unavailable to cite, in contrast with tainted research.
+ethic which should be operating instead, is that research suppressed from the entire world as punishment against its 
+creator for exercising civil rights, should not be treated by academia as research forever unavailable to cite, in 
+contrast with tainted research resulting from punishment upon research subjects.
 
 I am now done with discussing Fractal Mark And Sweep in a personal context. In the following chapters, I shall discuss this 
 algorithm more objectively.
