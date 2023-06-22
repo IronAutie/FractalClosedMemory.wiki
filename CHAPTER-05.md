@@ -24,3 +24,4 @@ Our isomorphism is expressed as a short body of arithmetic identities.
 
 The lowest levels of the tree are individual bits in their own sector utilization map.  The middle and 
 upper levels of the tree maintain additive counts of all sectors so far utilized under their control.
+The combined sector occupancy map, and all the intermediate sector counts, steer the search.
