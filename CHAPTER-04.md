@@ -15,9 +15,12 @@ to my then wife, Carol, already having fragile mental health, and so in retaliat
 employee evaluations as a pretext for firing me despite the quality and scope of my work.
 
 When Carol suddenly asked me to suicide with her, that was the last straw for the owner. He
-ordered me to rip the memory allocation project I designed, out of his product and destroy all the source files. I
-resigned in protest.  In retaliation, he promised he would sue if I used or even so much as cited
-this work, even though he also made it very clear he did not intend to use it himself.
+ordered me to rip out the memory allocation project I designed, out of his product, replace it with
+naive online first fit memory allocation, and then destroy all my source files and diagrams.  I was to
+become an ordinary engineer on his staff with less control over my own work, less pay, and fewer hours. 
+He also promised he would block any usage of the work I created, he would not verify that I ever
+created it, and he also made it very clear he would not be using it himself.  I resigned in protest.
+In retaliation, he intended to destroy all evidence that I worked for him other than financial records.
 
 He indeed eventually took down from his website any and all products in which I was involved.  I can provide Wayback Machine links in private as proof of my involvement, upon request.
 
