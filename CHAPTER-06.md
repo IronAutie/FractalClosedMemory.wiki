@@ -1,3 +1,9 @@
+[ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
+
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-05)
+
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-07)
+
 ### Chapter 6
 
 A review of the literature seems to reveal more algorithms supporting bin-packing for two
