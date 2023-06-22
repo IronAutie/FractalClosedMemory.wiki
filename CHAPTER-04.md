@@ -1,4 +1,10 @@
-### Chapter 4
+[ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/DISCUSSION)
+
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03)
+
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-05)
+
+### Chapter  3
 
 I was done four years after starting.
 
