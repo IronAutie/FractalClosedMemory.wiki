@@ -45,5 +45,5 @@ a packed set of bins in memory.  Figure 3 illustrates this reasoning.
 Expanding on this:  Multiple batch runs of Fractal Mark and Sweep could form, one run for
 each axis, results which could be combined into a genuine Voronoi diagram of unknown quality;
 and a two-dimensional Voronoi generator such as Fortune's Algorithm could have its results
-projected onto a one-dimensional number line to brute-force a bin-packing in microprocessor memory. 
-
+projected onto a one-dimensional number line to brute-force a bin-packing in microprocessor memory,
+also of unknown quality.
