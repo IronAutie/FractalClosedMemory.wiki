@@ -27,10 +27,13 @@ Our isomorphism is expressed as a short body of arithmetic identities.
 
 The lowest levels of the tree are individual bits in their own sector utilization map.  The middle and 
 upper levels of the tree maintain additive counts of all sectors so far utilized under their control.
-The combined sector occupancy map, and all the intermediate sector counts, steer the search.
+The combined sector occupancy map, alongside all the intermediate sector counts, steer the search.
 
 Using a tree this way allows the possibility of all kinds of "firsts" to be considered rather than
-First Fit's consideration of only the "first" location in RAM with the necessary gap.  As currently
-implemented, Fractal Mark And Sweep utilizes a breadth-first-search <sup>[ ]</sup> through the tree
-to find the first potential gap, or bin, to assign to the next memory object needed by the application.
+First Fit's consideration of only the "first" location in linear RAM with the necessary gap <sup>[ ]</sup>.  
+As currently implemented, Fractal Mark And Sweep utilizes a breadth-first-search <sup>[ ]</sup> 
+through the tree to find the first potential gap, or bin, to assign to the next memory object needed 
+by the application.
 
+We can adjust the speed or quality of the search by changing the tree search heuristic.  We do this
+already somewhat by traversing chunks of the tree whose size is proportional to the request.
