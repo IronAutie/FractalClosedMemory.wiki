@@ -47,6 +47,3 @@ each axis, results which could be combined into a genuine Voronoi diagram of unk
 and a two-dimensional Voronoi generator such as Fortune's Algorithm could have its results
 projected onto a one-dimensional number line to brute-force a bin-packing in microprocessor memory. 
 
-The implication gives rise to a question needing answered:  why bother putting in the work of 
-researching a better bin-packer for one dimension when one can utilize the results of a well-known 
-bin-packer of higher dimension and project that onto a number line?
