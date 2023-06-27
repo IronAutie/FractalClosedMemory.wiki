@@ -1,4 +1,4 @@
-Fractal Closed Memory
+Fractal Mark And Sweep Memory Allocator
 
 An Open Dissertation in the field of Computer Science, in Wiki format, by Andrew Jonathan Fine
 
