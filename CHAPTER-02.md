@@ -41,5 +41,11 @@ shows how the wrapped pointer could be created in psuedo-code.  [Plate 6](https:
 The top half of this drawing shows how it skips a gap (sequence of available memory) which is insufficient for the desired allocation, within plane 0.  Row 0 of plane 0 has a count of 24 sectors in use (out of 32 total for the row), leaving a row with unsufficient sectors available for a 12-sector allocation.  The algorithm bypasses row 0 in favor of row 1, returning a starting sector of 32 with an allocation length of 12 sectors.  The sector count on row 1 is updated accordingly. 
 
 The bottom half of this drawing shows how it will react differently given the same initial plane and rows counts, when the requested allocation length is different.  The algorithm recognizes a cross-line situation and decides to use it.  Here, the starting sector will be 24 with a sector length of 24, because the final 8 sectors of row 0 are recognized as unused, _immediately followed by_ a gap of 16 sectors.
+
+[Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) shows examples where greater precision in searching for unused sectors is required.  Assume these three rows are examples of plane 0, row 0, with identical row counts, but with gaps of 8 sectors existing but in different places:  left-hand, center, and right-hand sides.  The sector usage count at 24 are the same for these rows, but how can the different gaps in the row-detail of the fractal be found?
+
+Rather than perform a linear search inside the bits of a row to find that gap, we can apply the Six Sigma[] concept of reducing variation to increase speed and reliability.  Here, that means utilizing a table-lookup (TLU) routine[] stored in the Fractal Mark And Sweep library stored in the application's read-only-memory [].  TLU's use a lot of ROM, but when ROM was cheap like it was in the 1990's, why _not_ use it them?  
+
+[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-011-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LOOK-UP-TABLES) shows the framework of a two-dimensional TLU for scanning a bit pattern.  
  
 
