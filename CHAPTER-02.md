@@ -4,5 +4,5 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03)
 
-### Discussion:  Chapter 2, implementation.
+### Discussion:  Chapter 2, Implementation.
 
