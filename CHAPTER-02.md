@@ -22,8 +22,7 @@ is an overview of how the sector field is used.  The relation is given mapping t
 
 It can now be demonstrated how a new wrapped pointer is created.  
 
-[Plate 3](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)  
-begins with an unused fractal data structure.  Only the initial plane with its initial row is shown for clarity.
+[Plate 3](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION) begins with an unused fractal data structure.  Only the initial plane with its initial row is shown for clarity.
 
 [Plate 4](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-004-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-DECODING)
 shows that once the start sector and allocation length in sectors is known, these are filled in a register, with the MSB of the register raised to indicate the register's contents are a wrapped pointer.
