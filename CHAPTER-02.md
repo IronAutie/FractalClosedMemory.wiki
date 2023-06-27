@@ -6,3 +6,30 @@
 
 ### Discussion:  Chapter 2, Implementation.
 
+[Plate 1 of Chapter 2](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-001-OF-026:-FRACTAL-MARK-AND-SWEEP-MACHINE-POINTER) 
+shows how an application views a pointer to its own given memory space, assuming the most significant bit (MSB) of the pointer is drawn on the left-hanbd-side of the illustration.
+
+The memory space is divided into two equal parts. If the MSB has a value of zero, then the pointer is to be seen as natural for the microprocessor's architecture. Otherwise (the MSB having a value of one) this is a _wrapped pointer_ [], so called because this pointer must be "unwrapped" into a natural pointer before its data can be evaluated or modified.  
+
+Wrapped pointers are a common part of virtual computer architectures, designed for portabilty, so that the same programming language may be executed on a variety of real computers, a concept known as portability [], for allocating memory for program variables [].
+
+This particular wrapped pointer design represents an uninterrupted sequence of allocated sectors of memory: a 15-bit field for the starting sector of the allocation (to be called the _sector field_), with another 15-bit field respresenting the length of the allocation in sectors (to be called the _length field_).
+
+The 15-bit sector field addresses sectors starting from 0 to 32767.  The 15-bit length field describes sector lengths starting from 1 to 32768. Hence this wrapped pointer design can comfortably span all memory covered by the entire fractal as described.  (If more sectors are needed, additional depth of the fractal would become necessary, along with a wide microprocessor architecture, a topic reserved for a future discussion).
+
+[Plate 2](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-002-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-NEW-POINTER)
+is an overview of how the sector field is used.  The relation is given mapping the sector index number-line one-to-one and onto the memory address number-line, such that: the memory address is the start of memory plus the sector number scaled by the sector's size in bytes.
+
+It can now be demonstrated how a new wrapped pointer is created.  
+
+[Plate 3](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)  
+begins with an unused fractal data structure.  Only the initial plane with its initial row is shown for clarity.
+
+[Plate 4](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-004-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-DECODING)
+shows that once the start sector and allocation length in sectors is known, these are filled in a register, with the MSB of the register raised to indicate the register's contents are a wrapped pointer.
+
+(It will be up to the application to detect this raised bit and this pass the wrapped pointer to a library to get the memory allocation's actual address in RAM, an implementation of the above relation).
+
+[Plate 5](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-005-OF-026:-FRACTAL-MARK-AND-SWEEP-CREATING-A-NEW-POINTER)
+shows how the wrapped pointer could be created in psuedo-code.  [Plate 6](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-006-OF-026:-FRACTAL-MARK-AND-SWEEP-TRANSLATE-NEW-POINTER-TO-REAL-ADDRESS) shows psuedo-code for translating a wrapped pointer into a RAM address.
+
