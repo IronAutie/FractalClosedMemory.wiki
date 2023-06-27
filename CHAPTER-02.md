@@ -4,7 +4,7 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-03)
 
-### Discussion:  Chapter 2, Implementation.
+### Discussion:  Chapter 2, Searching.
 
 [Plate 1 of Chapter 2](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-001-OF-026:-FRACTAL-MARK-AND-SWEEP-MACHINE-POINTER) 
 shows how an application views a pointer to its own given memory space, assuming the most significant bit (MSB) of the pointer is drawn on the left-hanbd-side of the illustration.
