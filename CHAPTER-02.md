@@ -27,7 +27,7 @@ It can now be demonstrated how a new wrapped pointer is created.
 [Plate 4](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-004-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-DECODING)
 shows that once the start sector and allocation length in sectors is known, these are filled in a register, with the MSB of the register raised to indicate the register's contents are a wrapped pointer.
 
-(It will be up to the application to detect this raised bit and this pass the wrapped pointer to a library to get the memory allocation's actual address in RAM, an implementation of the above relation).
+(It will be up to the application to detect this raised bit and thus pass the identified wrapped pointer to a library to get the memory allocation's actual address in RAM, an implementation of the above relation).
 
 [Plate 5](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-005-OF-026:-FRACTAL-MARK-AND-SWEEP-CREATING-A-NEW-POINTER)
 shows how the wrapped pointer could be created in psuedo-code.  [Plate 6](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-006-OF-026:-FRACTAL-MARK-AND-SWEEP-TRANSLATE-NEW-POINTER-TO-REAL-ADDRESS) shows psuedo-code for translating a wrapped pointer into a RAM address.
