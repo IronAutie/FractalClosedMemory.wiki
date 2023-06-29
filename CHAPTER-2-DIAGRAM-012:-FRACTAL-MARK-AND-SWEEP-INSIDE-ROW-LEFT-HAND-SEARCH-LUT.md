@@ -6,9 +6,10 @@
 |          | | &vellip; | |  &vellip;  |  |  &vellip; |
 |          | | 32 |   | 0 |  |  0 | 
 | &vellip; | | | | |
-| FFFFFFFF | |  1 | | |
-|          | | &vellip; | | |
-|          | | 32 | | |
+| FFFFFFFF | |  1 |   | 0 |  | 32 |
+|          | |  2 |   | 1 |  | 31 | 
+|          | | &vellip; | |  &vellip;  |  |  &vellip; |
+|          | | 32 |   | 0 |  |  0 | 
 
 
 |     |     |     |     |
