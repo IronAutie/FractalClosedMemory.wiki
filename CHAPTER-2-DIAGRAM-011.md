@@ -1,4 +1,4 @@
-#### Figure A:  maximum sequence of 32 bits in row 
+#### Figure A:  Maximum sequence of 32 bits in a row 
 
 |     |     |     | 
 |:---:|:---:|:---:|
