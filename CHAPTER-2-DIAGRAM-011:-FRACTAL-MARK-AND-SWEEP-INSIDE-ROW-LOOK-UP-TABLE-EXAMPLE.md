@@ -1,8 +1,8 @@
 #### Figure A:  Maximum sequence of 32 bits in a row 
 
-|     |     |     |     |
-|:---:|:---:|:---:|:---:|
-|Pattern|&rarr;| Start | Length |
+|     |     |     |     |     |     |     |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Pattern|X|Request|&rarr;|Start|,|Length|
 | 00000000 | | 0 | 32 |
 | &vellip; | |  |    |
 | FFFFFFFF | | 31 |  0   |
