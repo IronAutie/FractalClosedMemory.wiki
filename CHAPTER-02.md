@@ -44,8 +44,6 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 [Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) shows examples where greater precision in searching for unused sectors is required.  Assume these three rows are examples of plane 0, row 0, with identical row counts, but with gaps of 8 sectors existing but in different places:  left-hand, center, and right-hand sides.  The sector usage count at 24 are the same for these rows, but how can the different gaps in the row-detail of the fractal be found?
 
-Rather than perform a linear search inside the bits of a row to find that gap, a table-lookup (TLU) routine can be used instead []. 
-
 [Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a two-dimensional TLU for scanning a 32 bit pattern to find the starting bit position with length, of the leftmost gap of already clear bits in the pattern, a variation of determining the pattern's Hamming Weight [].  The reader is referred to Appendix A for an example algorithm for computing this on microprocessor instruction sets which do not directly support this.
  
 
