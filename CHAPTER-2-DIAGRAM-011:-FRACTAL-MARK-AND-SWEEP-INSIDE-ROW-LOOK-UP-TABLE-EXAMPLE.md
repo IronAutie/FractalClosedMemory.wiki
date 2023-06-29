@@ -1,3 +1,11 @@
+[^^](https://github.com/IronAutie/FractalClosedMemory/wiki/DRAWINGS)
+
+[ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DRAWINGS)
+
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION)
+
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-012-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LH-SEARCH-LUT)
+
 #### Framework of table to map row pattern index with allocation request, into a bit sequence with length. 
 
 |     |     |     |     |     |     |     |
@@ -10,23 +18,4 @@
 | FFFFFFFF | |  1 | | |
 |          | | &vellip; | | |
 |          | | 32 | | |
-
-
-#### Figure C: Mapping from 32-bit row pattern into right-hand run start with length
-
-|     |     |     |     |
-|:---:|:---:|:---:|:---:|
-|Pattern|&rarr;| Start | Length |
-| 00000000 | | 0 | 32 |
-| 00000001 | | 0 | 31 |
-| &vellip; | |  |    |
-| 80000000 | | 1 | 31   |
-| 80000001 | | 1 | 30   |
-| &vellip; | |  |    |
-| FFFFFFFE | | 30 |  1   |
-| FFFFFFFF | | 31 |  0   |
-
-
-
-
 
