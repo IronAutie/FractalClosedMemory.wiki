@@ -6,9 +6,9 @@
 |  0  |          |  0  |
 
 
-#### Figure B: Mapping from row pattern into run start and length
+#### Figure B: Mapping from 32-bit row pattern into run start with length
 
-|     |     |     | 
+|     |     |     |     |
 |:---:|:---:|:---:|:---:|
 |Pattern|   | Run | Length |
 | 0000000000000000 | |  |
