@@ -2,6 +2,6 @@
 |   |   |   | 
 |---|---|---|
 | 0 |...| 0 |
-|&larr;|   |&rarr;|
+|&larr;| maximum sequence of 32 bits in row  |&rarr;|
 
 
