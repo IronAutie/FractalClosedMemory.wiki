@@ -14,5 +14,6 @@
 | 0000000000000000 | |  |
 | 0000000000000001 | |  |
 |  &vellip; | |  |
-|&larr;| maximum sequence of 32 bits in row |&rarr;|
+| FFFFFFFFFFFFFFFF | |  |
+
 
