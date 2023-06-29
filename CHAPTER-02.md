@@ -46,6 +46,6 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 Rather than perform a linear search inside the bits of a row to find that gap, a table-lookup (TLU) routine can be used instead []. 
 
-[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-011-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LOOK-UP-TABLES) shows an example framework of a two-dimensional TLU for scanning a bit pattern.  
+[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a two-dimensional TLU for scanning a 32 bit pattern to find the starting bit position with length, of the leftmost gap of already clear bits in the pattern, a variation of determining the pattern's Hamming Weight [].  The reader is referred to Appendix A for an example algorithm for computing this on microprocessor instruction sets which do not directly support this.
  
 
