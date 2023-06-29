@@ -10,10 +10,10 @@
 
 |     |     |     |     |
 |:---:|:---:|:---:|:---:|
-|Pattern|   | Run | Length |
-| 0000000000000000 | |  |
-| 0000000000000001 | |  |
-|  &vellip; | |  |
-| FFFFFFFFFFFFFFFF | |  |
+|Pattern|&rarr;| Run | Length |
+| 0000000000000000 | |  |    |
+| 0000000000000001 | |  |    |
+|  &vellip;        | |  |    |
+| FFFFFFFFFFFFFFFF | |  |    |
 
 
