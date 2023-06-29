@@ -44,6 +44,20 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 [Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) shows examples where greater precision in searching for unused sectors is required.  Assume these three rows are examples of plane 0, row 0, with identical row counts, but with gaps of 8 sectors existing but in different places:  left-hand, center, and right-hand sides.  The sector usage count at 24 are the same for these rows, but how can the different gaps in the row-detail of the fractal be found?
 
-[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a mapping for scanning any 32 bit pattern (as shown in Figure A) to find the starting bit position with length, of the leftmost gap of already clear bits in the pattern: a variation of determining the pattern's Hamming Weight [].  The reader is referred to Appendix A for an example algorithm for computing this on microprocessor instruction sets which do not directly support this.
+[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a mapping for scanning any 32 bit pattern (as shown in Figure A) to find a starting bit position ( 0 to 31 - or 5 bits) with length (0 to 32) of already clear bits in the pattern: a variation of determining the pattern's Hamming Weight [].  
+
+Three calculations are needed:
+
+Figure B is a mapping to find the largest enclosed (center) pattern for the first potential row able to by itself satisfy a sector allocation request.
+
+Figure C is a mapping to find the largest starting (right-hand) pattern for the first potential row able to _begin_ satisfying the request.
+
+Figure D is a mapping to find the largest ending (left-hand) pattern for the final potential row able to _complete_ satisfying the request.
+
+Hence, Figure B resolves situations which can be satisfied up to 32 bits only, dealing with memory fragmentation with a row; and Figures C and D deal with larger fragmentation issues between rows.
+
+For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of 2 ** 32 possible solutions, very expensive in read-only-memory but possibly worth it in some applications.  Appendix A of the dicussion shows example algorthms suitable for smaller systems, such as were used during initial development.
+
+
  
 
