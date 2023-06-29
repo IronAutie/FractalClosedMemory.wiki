@@ -56,7 +56,7 @@ Figure B is the in-row center search algorithm: a tuple-to-tuple mapping to find
 
 Hence, Figure B resolves situations which can be satisfied up to 32 bits only, dealing with memory fragmentation with a row; and Figures C and D deal with larger fragmentation issues between rows.
 
-For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions, very expensive in read-only-memory but possibly worth it in some applications.  Appendix A of the discussion shows example algorthms suitable for smaller systems, such as were used during initial development.
+For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions, very expensive in programmable read-only-memory but possibly worth it in some applications.  Appendix A of the discussion shows example algorthms suitable for smaller systems, such as were used during initial development.
 
 
  
