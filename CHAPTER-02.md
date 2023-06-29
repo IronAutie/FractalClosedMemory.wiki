@@ -52,7 +52,7 @@ Figure B is the in-row center search algorithm: a tuple-to-tuple mapping to find
 
 Figure C is a mapping to find the widest starting (right-hand) result for the first potential row able to _begin_ satisfying the request.
 
-Figure D is a mapping to find the widest ending (left-hand) pattern for the final potential row able to _complete_ satisfying the request.
+[Plate 12](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT) is a mapping to find the widest ending (left-hand) pattern for the final potential row able to _complete_ satisfying the request.
 
 Hence, Figure B resolves situations which can be satisfied up to 32 bits only, dealing with memory fragmentation with a row; and Figures C and D deal with larger fragmentation issues between rows.
 
