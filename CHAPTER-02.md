@@ -48,15 +48,15 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 The next three plates show tables representing the main calculations needed to scan 32 bit patterns to grant memory allocation requests:
 
-[Plate 14](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT) is the in-row center search algorithm: a tuple-to-tuple mapping to find the subpattern starting with most significant bit possible enclosed for the first potential row able to by itself satisfy a sector allocation request. It takes the intersection of row pattern index, found with a request with up to 32 sectors for the row pattern to grant, returning the tuple of starting bit position with length that is the closest fit, if any.
+[Plate 12](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT) is a mapping to find the widest ending (left-hand) pattern for the final potential row able to _complete_ satisfying the request.
 
 [Plate 13](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-013-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-RH-SEARCH-LUT) is a mapping to find the widest starting (right-hand) result for the first potential row able to _begin_ satisfying the request.
 
-[Plate 12](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT) is a mapping to find the widest ending (left-hand) pattern for the final potential row able to _complete_ satisfying the request.
+[Plate 14](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT) is the in-row center search algorithm: a tuple-to-tuple mapping to find the subpattern starting with most significant bit possible enclosed for the first potential row able to by itself satisfy a sector allocation request. It takes the intersection of row pattern index, found with a request with up to 32 sectors for the row pattern to grant, returning the tuple of starting bit position with length that is the closest fit, if any.  
 
-Hence, Figure B resolves situations which can be satisfied up to 32 bits only, dealing with memory fragmentation with a row; and Figures C and D deal with larger fragmentation issues between rows.
+[Plate 14](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT) is also the table needed to solve provided the solutions posed in [Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) for determining the same ammount of sectors posed in different starting locations in the same row.
 
-For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions, very expensive in programmable read-only-memory but possibly worth it in some applications.  Appendix A of the discussion shows example algorthms suitable for smaller systems, such as were used during initial development.
+(NOTE: For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions, very expensive in programmable read-only-memory but possibly worth it in some applications.  Appendix A of the discussion shows example algorthms suitable for smaller systems, such as were used during initial development.
 
 
  
