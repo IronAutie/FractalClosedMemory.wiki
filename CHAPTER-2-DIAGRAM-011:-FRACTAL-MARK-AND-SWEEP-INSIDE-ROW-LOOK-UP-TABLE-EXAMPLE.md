@@ -1,4 +1,4 @@
-#### Figure A:  Maximum sequence of 32 bits in a row 
+#### Figure A: Framework of a table to map a row pattern index with allocation request, into a bit sequence with length. 
 
 |     |     |     |     |     |     |     |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
