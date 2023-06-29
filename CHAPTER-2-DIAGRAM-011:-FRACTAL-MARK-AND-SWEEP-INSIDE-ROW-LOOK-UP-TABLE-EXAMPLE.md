@@ -4,7 +4,7 @@
 
 [ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION)
 
-[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-012-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LH-SEARCH-LUT)
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT)
 
 #### Framework of table to map row pattern index with allocation request, into a bit sequence with length. 
 
