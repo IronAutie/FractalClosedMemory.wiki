@@ -44,9 +44,9 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 [Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) shows examples where greater precision in searching for unused sectors is required.  Assume these three rows are examples of plane 0, row 0, with identical row counts, but with gaps of 8 sectors existing but in different places:  left-hand, center, and right-hand sides.  The sector usage count at 24 are the same for these rows, but how can the different gaps in the row-detail of the fractal be found?
 
-[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a mapping for scanning any 32 bit pattern (as shown in Figure A) to find a starting bit position ( 0 to 31 - or 5 bits) with length (0 to 32) of already clear bits in the pattern: a variation of determining the pattern's Hamming Weight [].  
+[Plate 11](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE) shows an example framework of a mapping for scanning any 32 bit pattern (as shown in Figure A) to find a starting bit position ( 0 to 31 - or 5 bits) with length (0 to 32) of already clear bits in the pattern: a variation of determining the Hamming Weight [] of the inverse of the pattern.  
 
-Three calculations are needed:
+Figures B, C, and D are tables representing the main calculations needed to scan 32 bit patterns:
 
 Figure B is the in-row center search algorithm: a tuple-to-tuple mapping to find the subpattern starting with most significant bit possible enclosed for the first potential row able to by itself satisfy a sector allocation request. It takes the intersection of row pattern index, found with a request with up to 32 sectors for the row pattern to grant, returning the tuple of starting bit position with length that is the closest fit, if any.
 
