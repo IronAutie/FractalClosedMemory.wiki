@@ -2,7 +2,8 @@
 
 |     |     |     | 
 |:---:|:---:|:---:|
-| 0 |&hellip;| 0 |
+| MSB | &hellip; | LSB |
+|  0  |          |  0  |
 |&larr;| maximum sequence of 32 bits in row |&rarr;|
 
 
