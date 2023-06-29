@@ -6,7 +6,7 @@
 |  0  |          |  0  |
 
 
-#### Figure B: Mapping from 32-bit row pattern into run start with length
+#### Figure B: Mapping from 32-bit row pattern into leftmost run start with length
 
 |     |     |     |     |
 |:---:|:---:|:---:|:---:|
