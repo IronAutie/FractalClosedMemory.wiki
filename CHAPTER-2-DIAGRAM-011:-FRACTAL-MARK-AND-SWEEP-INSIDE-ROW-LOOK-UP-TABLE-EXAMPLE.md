@@ -3,9 +3,9 @@
 |     |     |     |     |     |     |     |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |Pattern|X|Request|&rarr;|Start|,|Length|
-| 00000000 | | 0 | 32 |
-| &vellip; | |  |    |
-| FFFFFFFF | | 31 |  0   |
+| 00000000 | | | | |
+| &vellip; | | | | |
+| FFFFFFFF | | | | |
 
 
 #### Figure C: Mapping from 32-bit row pattern into right-hand run start with length
