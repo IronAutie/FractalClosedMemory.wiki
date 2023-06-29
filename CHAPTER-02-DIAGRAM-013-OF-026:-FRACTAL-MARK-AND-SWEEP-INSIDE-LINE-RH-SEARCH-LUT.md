@@ -1,3 +1,5 @@
+https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT
+
 |     |     |     |     |     |     |     |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |Pattern|X|Request|&rarr;|Start|,|Length|
