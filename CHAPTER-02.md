@@ -48,7 +48,7 @@ The bottom half of this drawing shows how it will react differently given the sa
 
 The next three plates show tables representing the main calculations needed to scan 32 bit patterns to grant memory allocation requests:
 
-Figure B is the in-row center search algorithm: a tuple-to-tuple mapping to find the subpattern starting with most significant bit possible enclosed for the first potential row able to by itself satisfy a sector allocation request. It takes the intersection of row pattern index, found with a request with up to 32 sectors for the row pattern to grant, returning the tuple of starting bit position with length that is the closest fit, if any.
+[Plate 14](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT) is the in-row center search algorithm: a tuple-to-tuple mapping to find the subpattern starting with most significant bit possible enclosed for the first potential row able to by itself satisfy a sector allocation request. It takes the intersection of row pattern index, found with a request with up to 32 sectors for the row pattern to grant, returning the tuple of starting bit position with length that is the closest fit, if any.
 
 [Plate 13](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-013-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-RH-SEARCH-LUT) is a mapping to find the widest starting (right-hand) result for the first potential row able to _begin_ satisfying the request.
 
