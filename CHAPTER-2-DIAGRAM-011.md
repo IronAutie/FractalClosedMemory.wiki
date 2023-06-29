@@ -2,5 +2,5 @@
 | | | | 
 |-|-|-|
 |0| |0|
-| |&#2190; 32 bit maximum empty sequence in row &#2190;| |
+| |&larr;32 bit maximum empty sequence in row &larr;| |
 
