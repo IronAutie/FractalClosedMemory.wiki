@@ -1,9 +1,11 @@
 #### Figure A:  Maximum sequence of 32 bits in a row 
 
-|     |     |     | 
-|:---:|:---:|:---:|
-| MSB | &hellip; | LSB |
-|  0  |          |  0  |
+|     |     |     |     |
+|:---:|:---:|:---:|:---:|
+|Pattern|&rarr;| Start | Length |
+| 00000000 | | 0 | 32 |
+| &vellip; | |  |    |
+| FFFFFFFF | | 31 |  0   |
 
 
 #### Figure C: Mapping from 32-bit row pattern into right-hand run start with length
