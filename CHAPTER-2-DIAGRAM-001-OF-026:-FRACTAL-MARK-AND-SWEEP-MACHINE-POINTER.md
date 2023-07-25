@@ -6,13 +6,15 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-002-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-NEW-POINTER)
 
-32-bit Word
+#### Composition of Fractal Mark And Sweep Pointer
+
+Bitmap of 32-bit machine pointer
 |   |   |                 |                 |
 |:-----:|:-----:|:---------------:|:---------------:|
 | 1 bit | 1 bit | 15 bits | 15 bits |
 | T | 0 | SSSSSSSSSSSSSSS | LLLLLLLLLLLLLLL |
 
-Legend
+Legend of bitmap
 |        |              |                                       |
 |:------:|:------------:|:--------------------------------------|
 | Marker | Title        | Description                           |
