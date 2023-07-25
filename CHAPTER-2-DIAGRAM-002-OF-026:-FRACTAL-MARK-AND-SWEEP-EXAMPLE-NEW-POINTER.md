@@ -6,7 +6,6 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)
 
-### Here's a geoJSON map in markdown
 
 ```geojson
 {
@@ -17,7 +16,7 @@
           [-200,135],
           [-200,135],
           [-195,135],
-          [-195,130]
+          [-200,130]
       ]
   ]
 }
