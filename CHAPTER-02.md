@@ -56,7 +56,7 @@ The next three plates show tables representing the main calculations needed to s
 
 [Plate 14](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT) is also the table providing the solutions to the dilemma posed in [Plate 10](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION) for determining the same ammount of sectors posed in different starting locations in the same row.
 
-(NOTE: For each type of calculation (left-hand, center, and right-hand) a brute-force approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions, very expensive in programmable read-only-memory but possibly worth it in some applications.  Appendix A of the discussion shows example algorithms suitable for smaller systems, such as were used during initial development.
+(NOTE: For each type of calculation (left-hand, center, and right-hand) a brute-force table-based approach would involve a pre-computed table of (2 ** 32) * 32 possible solutions).
 
 
  
