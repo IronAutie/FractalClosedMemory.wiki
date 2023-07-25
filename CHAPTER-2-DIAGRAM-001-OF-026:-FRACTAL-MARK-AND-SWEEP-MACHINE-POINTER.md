@@ -14,7 +14,7 @@
 
 Legend
 |        |              |                                       |
-|:------:|:------------:|:-------------------------------------:|
+|:------:|:------------:|:--------------------------------------|
 | Marker | Title        | Description                           |
 |   T    | Pointer Type | 0 - Ordinary machine pointer          |
 |        |              | 1 - Wrapped (virtual machine) pointer |
