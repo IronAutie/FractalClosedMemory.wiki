@@ -6,9 +6,14 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)
 
-Plane 0:  Bit Count == 1
+Table of Planes in Cube (Entire allocation Map)
+| Index | Bit Count |
+|:-----:|:---------:|
+|   0   | 1 |
+| &vellip; | |
+|  31   | 0 |
 
-Table of Rows in Plane
+Table of Rows in Plane 0
 | Index | Bit Map  | Bit Count |
 |:-----:|:--------:|:---------:|
 |   0   | 80000000 | 1 |
