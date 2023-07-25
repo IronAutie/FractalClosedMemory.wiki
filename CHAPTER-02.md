@@ -11,7 +11,7 @@ shows how an application views a pointer to its own given memory space, assuming
 
 The memory space is divided into two equal parts. If the MSB has a value of zero, then the pointer is to be seen as natural for the microprocessor's architecture. Otherwise (the MSB having a value of one) this is a _wrapped pointer_ [], so called because this pointer must be "unwrapped" into a natural pointer before its data can be evaluated or modified.  
 
-Wrapped pointers are a common part of virtual computer architectures, designed for portabilty, so that the same programming language may be executed on a variety of real computers, a concept known as portability [], for allocating memory for program variables [].
+Wrapped pointers are a common part of virtual computer architectures[], so that the same programming language may be executed on a variety of real computers, a concept known as portability [], for allocating memory for program variables [].
 
 This particular wrapped pointer design represents an uninterrupted sequence of allocated sectors of memory: a 15-bit field for the starting sector of the allocation (to be called the _sector field_), with another 15-bit field respresenting the length of the allocation in sectors (to be called the _length field_).
 
