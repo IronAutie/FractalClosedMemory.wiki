@@ -8,13 +8,13 @@
 
 #### Composition of Fractal Mark And Sweep Pointer
 
-Bitmap of 32-bit machine pointer
+Bit map of 32-bit machine pointer
 |   |   |                 |                 |
 |:-----:|:-----:|:---------------:|:---------------:|
 | 1 bit | 1 bit | 15 bits | 15 bits |
 | T | 0 | SSSSSSSSSSSSSSS | LLLLLLLLLLLLLLL |
 
-Legend of bitmap
+Legend of bit map
 |        |              |                                       |
 |:------:|:------------:|:--------------------------------------|
 | Marker | Title        | Description                           |
