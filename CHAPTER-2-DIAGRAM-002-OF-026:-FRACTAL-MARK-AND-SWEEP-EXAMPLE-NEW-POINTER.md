@@ -12,7 +12,7 @@ Table of Rows in Plane
 | Index | Bit Map  | Bit Count |
 |:-----:|:--------:|:---------:|
 |   0   | 80000000 | 1 |
-| 
+| &vellip; | |
 |  31   | 00000000 | 0 |
 
 
