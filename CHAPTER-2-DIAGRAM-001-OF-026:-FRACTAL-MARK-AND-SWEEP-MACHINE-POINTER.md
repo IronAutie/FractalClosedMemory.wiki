@@ -6,6 +6,7 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-002-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-NEW-POINTER)
 
+32-bit Word
 |   |   |                 |                 |
 |:-----:|:-----:|:---------------:|:---------------:|
 | 1 bit | 1 bit | 15 bits | 15 bits |
@@ -21,6 +22,7 @@ Legend
 |   0    |   RESERVED   | Never used |
 | | | |
 |   S    |    Start     | Index to start sector of allocation   |
+| | | |
 |   L    |    Length    | Number of sectors in allocation       |
 | | | |
 
