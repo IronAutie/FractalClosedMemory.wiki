@@ -6,6 +6,24 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)
 
+### Here's a geoJSON map in markdown
+
+```geojson
+{
+  "type": "Polygon",
+  "coordinates": [
+      [
+          [-90,30],
+          [-90,35],
+          [-90,35],
+          [-85,35],
+          [-85,30]
+      ]
+  ]
+}
+```
+
+
 
 ```topojson
 {
