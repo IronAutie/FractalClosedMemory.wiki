@@ -12,7 +12,7 @@
   "type": "Topology",
   "transform": {
     "scale": [0.0005000500050005, 0.00010001000100010001],
-    "translate": [200, 0]
+    "translate": [210, 0]
   },
   "objects": {
     "example": {
