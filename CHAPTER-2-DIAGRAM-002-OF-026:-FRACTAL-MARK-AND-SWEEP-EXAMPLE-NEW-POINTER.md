@@ -6,7 +6,7 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-003-OF-026:-FRACTAL-MARK-AND-SWEEP-ADDRESS-CREATION)
 
-Table of Planes in Cube (Entire allocation Map)
+Table of Planes in Cube (Entire Allocation Map)
 | Index | Bit Count |
 |:-----:|:---------:|
 |   0   | 1 |
