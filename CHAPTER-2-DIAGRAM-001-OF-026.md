@@ -6,8 +6,11 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-002-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-NEW-POINTER)
 
-|     |     |     |     |     |     |     |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|      |     |     |     |     |     |     |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Type |
+
+
 |Pattern|X|Request|&rarr;|Start|,|Length|
 | 00000000 | |  1 |   | 31 |  | 1 |
 |          | |  2 |   | 30 |  | 2 | 
