@@ -8,3 +8,9 @@
 | FFFFFF00 | |  8 |   | 24 |  |  8 |
 | &vellip; | | | | |
 | FFFFFFFF | |  8 |   | 0 |  |  0 |
+
+|                |   |                         |   |                     |
+|:--------------:|:-:|:------------------------|:-:|:--------------------|
+| Chapter 2      |   | <u>Fractal Mark & Sweep</u> |    | (c) Andrew Jonathan | 
+| Plate 14 of 26 |   |Inside Row CTR Search LUT|   | Fine CC SA-BY-3.0   |
+|                |   |                         |   |                     |
