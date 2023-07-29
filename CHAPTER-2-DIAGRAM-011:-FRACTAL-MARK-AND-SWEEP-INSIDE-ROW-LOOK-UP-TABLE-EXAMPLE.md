@@ -19,8 +19,8 @@
 |          | | &vellip; | | |
 |          | | 32 | | |
 
-|                |                 |                         |
-|:--------------:|:---------------:|:------------------------|
-| Chapter 2      |                 | <u>Fractal Mark & Sweep</u> |
-| Plate 11 of 26 |                 | Look-up-table Framework |
-|                |                 |                         |
+|                |   |                         |   |                     |
+|:--------------:|:-:|:------------------------|:-:|:--------------------|
+| Chapter 2      |   | <u>Fractal Mark & Sweep</u> | (c) Andrew Jonathan | 
+| Plate 11 of 26 |   | Look-up-table Framework |   | Fine                |
+|                |   |                         |   | CC SA-BY-3.0        |
