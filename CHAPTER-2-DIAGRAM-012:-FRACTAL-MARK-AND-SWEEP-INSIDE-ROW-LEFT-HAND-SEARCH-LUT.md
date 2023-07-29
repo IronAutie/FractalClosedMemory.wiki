@@ -18,3 +18,9 @@
 |          | |  2 |   | 0 |  |  0 | 
 |          | | &vellip; | |  &vellip;  |  |  &vellip; |
 |          | | 32 |   | 0 |  |  0 | 
+
+|                |   |                         |   |                     |
+|:--------------:|:-:|:------------------------|:-:|:--------------------|
+| Chapter 2      |   | <u>Fractal Mark & Sweep</u> |    | (c) Andrew Jonathan | 
+| Plate 12 of 26 |   | Inside Row LH Search LUT|   | Fine CC SA-BY-3.0   |
+|                |   |                         |   |                     |
