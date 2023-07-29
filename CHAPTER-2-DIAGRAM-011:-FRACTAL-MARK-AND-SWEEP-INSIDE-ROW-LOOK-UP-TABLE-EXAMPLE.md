@@ -21,6 +21,6 @@
 
 |                |                 |                         |
 |:--------------:|:---------------:|:------------------------|
-| Chapter 2      |                 | Fractal Mark & Sweep    |
+| Chapter 2      |                 | <u>Fractal Mark & Sweep</u> |
 | Plate 11 of 26 |                 | Look-up-table Framework |
 |                |                 |                         |
