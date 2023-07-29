@@ -26,3 +26,9 @@
 |          | | &vellip; | |  &vellip;  |  |  &vellip; |
 |          | | 31 |   | 0 |  |  0 | 
 |          | | 32 |   | 0 |  |  0 | 
+
+|                |   |                         |   |                     |
+|:--------------:|:-:|:------------------------|:-:|:--------------------|
+| Chapter 2      |   | <u>Fractal Mark & Sweep</u> |    | (c) Andrew Jonathan | 
+| Plate 13 of 26 |   | Inside Row RH Search LUT|   | Fine CC SA-BY-3.0   |
+|                |   |                         |   |                     |
