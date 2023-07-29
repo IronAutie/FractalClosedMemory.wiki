@@ -6,4 +6,4 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-009-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-PARTIAL-LINES-ALLOCATION)
 
-![SKM_C25823061611180_0009](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/6221374b-6354-4407-8e51-64c6e57e2f74)
+![Chapter 02 Plate 008 of 026 drawio](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/716b41a5-c0dd-4f13-a05a-9c90930642f1)
