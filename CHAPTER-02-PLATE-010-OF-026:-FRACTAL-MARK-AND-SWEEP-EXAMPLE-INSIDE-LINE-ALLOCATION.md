@@ -6,4 +6,4 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-011:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LOOK-UP-TABLE-EXAMPLE)
 
-![SKM_C25823061611180_0011](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/ebb60bb1-833a-4239-8405-64ec2e2d5963)
+![Chapter 02 Plate 010 of 026 drawio](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/b6ea475a-74e1-4859-ad6b-fc4f3c9f4612)
