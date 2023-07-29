@@ -6,4 +6,4 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-005-OF-026:-FRACTAL-MARK-AND-SWEEP-CREATING-A-NEW-POINTER)
 
-![SKM_C25823061611180_0005](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/42edb810-9a68-468d-b7bc-c5008c7fb801)
+![Chapter 02 Plate 004 of 026 drawio](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/c3c3ec7b-2027-49d4-a45b-d7512d99edfa)
