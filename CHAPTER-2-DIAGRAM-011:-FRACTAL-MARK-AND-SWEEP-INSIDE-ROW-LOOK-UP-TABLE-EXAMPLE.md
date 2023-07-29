@@ -19,3 +19,7 @@
 |          | | &vellip; | | |
 |          | | 32 | | |
 
+|                |                 |                         |
+|:--------------:||:------------------------|                |
+| Chapter 2      || Fractal Mark & Sweep    |
+| Plate 11 of 26 || Look-up-table Framework |
