@@ -2,7 +2,7 @@
 
 [ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DRAWINGS)
 
-[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-012-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-LH-SEARCH-LUT)
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-2-DIAGRAM-012-OF-026%3A-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT)
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-014-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT)
 
