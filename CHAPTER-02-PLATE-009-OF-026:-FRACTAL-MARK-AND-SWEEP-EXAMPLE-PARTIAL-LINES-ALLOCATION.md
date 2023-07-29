@@ -6,4 +6,4 @@
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-010-OF-026:-FRACTAL-MARK-AND-SWEEP-EXAMPLE-INSIDE-LINE-ALLOCATION)
 
-![SKM_C25823061611180_0010](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/ad61bf20-a83e-43f3-8b38-c76cf4d2730d)
+![Chapter 02 Plate 009 of 026 drawio](https://github.com/IronAutie/FractalClosedMemory/assets/77251957/2e89f034-893f-4c6c-b5e0-063d3778e1ae)
