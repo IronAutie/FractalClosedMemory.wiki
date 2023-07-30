@@ -4,7 +4,7 @@
 
 [ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-013-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-ROW-LEFT-HAND-SEARCH-LUT)
 
-[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-015-OF-026:-FRACTAL-MARK-AND-SWEEP-INSIDE-LINE-CTR-SEARCH-LUT)
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-015-OF-026:-FRACTAL-MARK-AND-SWEEP-BETWEEN-PLANES-SEARCH)
 
 |     |     |     |     |     |     |     |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
