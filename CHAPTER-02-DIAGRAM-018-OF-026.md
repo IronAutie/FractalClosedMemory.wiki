@@ -2,7 +2,7 @@
 
 [ ^](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DRAWINGS)
 
-[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-017-OF-026:-FRACTAL-MARK-AND-SWEEP-RHT-EDGE-LUT)
+[ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-017-OF-026:-FRACTAL-MARK-AND-SWEEP-RHT-EDGE-LUT)
 
 [ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-019-OF-026:-FRACTAL-MARK-AND-SWEEP-SMALL-ALLOCATION-HELPER-FUNCTIONS)
 
@@ -36,3 +36,9 @@ case x ≤ SECTORS_PER_ROW  // x is number of sectors requested
     return ∅
 
 ```
+
+|                |   |                         |   |                     |
+|:--------------:|:-:|:------------------------|:-:|:--------------------|
+| Chapter 2      |   | <u>Fractal Mark & Sweep</u> |    | (c) Andrew Jonathan | 
+| Plate 18 of 26 |   | SMALL ALLOCATION CASE   |   | Fine CC SA-BY-3.0   |
+|                |   |                         |   |                     |
