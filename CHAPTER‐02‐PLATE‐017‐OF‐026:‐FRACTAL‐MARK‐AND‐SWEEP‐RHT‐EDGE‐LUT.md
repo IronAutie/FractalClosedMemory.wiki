@@ -4,7 +4,7 @@
 
 [ <](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-016-OF-026:-FRACTAL-MARK-AND-SWEEP-LFT-EDGE-LUT)
 
-[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-PLATE-018-OF-026:-FRACTAL-MARK-AND-SWEEP-SMALL-ALLOCATION-CASE)
+[ >](https://github.com/IronAutie/FractalClosedMemory/wiki/CHAPTER-02-DIAGRAM-018-OF-026:-FRACTAL-MARK-AND-SWEEP-SMALL-ALLOCATION-CASE)
 
 |          |            |                         |
 |:--------:|-----------:|:-----------------------:|
