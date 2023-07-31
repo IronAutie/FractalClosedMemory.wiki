@@ -8,17 +8,17 @@
 
 
 ```
-    has_sectors (row, request)           // single row version 
-        result ← CTR_LUT [row].magnitude) 
-        if (result >= request) return result
-        return ∅
+has_sectors (row, request)           // single row version 
+    result ← CTR_LUT [row].magnitude) 
+    if (result >= request) return result
+    return ∅
 
-    has_sectors (row_a, row_b, request)  // pair of adjacent rows version 
-        magnitude_a     ← RHT_LUT [row_a].magnitude
-        magnitude_b     ← LFT_LUT [row_b].magnitude
-        magnitude_total ← magnitude_a + magnitude_b
-        if (request > magnitude_total) return ∅
-        return RHT_LUT [row_a].edge
+has_sectors (row_a, row_b, request)  // pair of adjacent rows version 
+    magnitude_a     ← RHT_LUT [row_a].magnitude
+    magnitude_b     ← LFT_LUT [row_b].magnitude
+    magnitude_total ← magnitude_a + magnitude_b
+    if (request > magnitude_total) return ∅
+    return RHT_LUT [row_a].edge
 
 ```
 
